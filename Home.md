@@ -1,3 +1,3 @@
 Welcome to the DealOrNoDeal wiki!
 
-![](<a href="https://ibb.co/mJLt8xP"><img src="https://i.ibb.co/VV7DmKk/30852777-porsche-panamera-haendler-china-schnaeppchen-preis-angebot-kunden-wut-social-media-2axq6-SQ.jpg" alt="30852777-porsche-panamera-haendler-china-schnaeppchen-preis-angebot-kunden-wut-social-media-2axq6-SQ" border="0"></a>)
+![](<a href="https://ibb.co/NLV2y4j"><img src="https://i.ibb.co/Bgz2C1Z/deal-or-no-deal-aidacosma.jpg" alt="deal-or-no-deal-aidacosma" border="0"></a>)
